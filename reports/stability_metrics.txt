@@ -1,0 +1,2 @@
+Explanation Stability (Lipschitz Constant Estimate): 2.9273
+(Lower is more stable)

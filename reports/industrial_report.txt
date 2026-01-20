@@ -1,0 +1,12 @@
+Industrial Validation Report
+============================
+Model Configuration: {'n_estimators': 50, 'max_depth': 4, 'learning_rate': 0.2, 'subsample': 1.0, 'reg_alpha': 5}
+
+Performance (Test Set):
+  KS Statistic: 0.4256
+  Gini Coeff:   0.5565
+  AUC:          0.7782
+
+Stability:
+  PSI (Train vs Test): 0.0011
+  Verdict: STABLE

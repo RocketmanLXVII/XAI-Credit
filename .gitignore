@@ -1,0 +1,26 @@
+# System
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/source/
+data/harmonized/
+data/synthetic/
+data/processed/
+*.parquet
+*.csv
+!data/schema_map.csv
+
+# Models & Artifacts
+*.pkl
+*.joblib
+src/models/**/*.pkl
+src/models/**/*.json
+reports/logs/
+
+# IDE
+.vscode/
+.idea/

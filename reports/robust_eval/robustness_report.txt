@@ -1,0 +1,6 @@
+Robust Evaluation Report
+========================
+Base AUC: 0.7388
+95% CI: [0.7343, 0.7434]
+DPD (Soft): nan
+Stress AUC: 0.7384
